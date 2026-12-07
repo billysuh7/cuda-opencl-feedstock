@@ -1,5 +1,5 @@
 {% set name = "cuda-opencl" %}
-{% set version = "13.5.25" %}
+{% set version = "13.5.76" %}
 {% set lib_version = "1.0.0" %}
 {% set cuda_version = "13.5" %}
 {% set platform = "linux-x86_64" %}  # [linux64]
@@ -10,9 +10,9 @@
 {% set target_name = "arm64" %}  # [win and arm64]
 {% set extension = "tar.xz" %}  # [not win]
 {% set extension = "zip" %}  # [win]
-{% set sha256 = "151d2a2a1ea2a5d5e10083fcf513e760861c08ee35436d938c6d4b34bce3901d" %}  # [linux64]
-{% set sha256 = "93c2fb43a3e0e2ebbfe1333a68ed11b1ff48f380992ae33ee97f0322f1c882d5" %}  # [win64]
-{% set sha256 = "234a9ec1cd34c13089d55afcf7711276afc38f497a9c4bacf2d3154d601590cf" %}  # [win and arm64]
+{% set sha256 = "54aef3a28f8fdef72aeac127da30d1acb238649ad852e2408be1292e2d6f5718" %}  # [linux64]
+{% set sha256 = "8880f37977176f924cedb4ce53e3f0c8bce5c3d9297246ecce7cbd55e83cb996" %}  # [win64]
+{% set sha256 = "c697d34b59032b1168ed44a442b6a687b7560da7a9c2777fbf740516bfb4b489" %}  # [win and arm64]
 
 package:
   name: {{ name|lower }}-split
